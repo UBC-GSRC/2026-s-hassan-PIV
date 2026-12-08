@@ -3342,6 +3342,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 111.76) (xy 160.02 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db8226b2-8c2a-4a65-a15c-433d04b8804b")
+	)
+	(wire
+		(pts
 			(xy 135.89 48.26) (xy 134.62 48.26)
 		)
 		(stroke
@@ -3369,6 +3379,16 @@
 			(type default)
 		)
 		(uuid "f8b41796-892e-42ba-8521-83f688707d80")
+	)
+	(label "Exposure_signal"
+		(at 138.43 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "26b50090-6ed1-451d-b84b-d00913d64bb5")
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
